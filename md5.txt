@@ -2,13 +2,13 @@
 28d0d4d5a08c8dac8fa60835177a0409  .github/workflows/main.yml
 b56ffb2fa5ca6bf7fc37e617a1f41630  LICENSE
 5c67b4d73414c598771446f34d5cef98  README.md
-2e92703ebfcd39b792a39df91d425454  date.txt
+a6c5298055b01a4c4ee9986535b6786b  date.txt
 cb34b632e741f56fe5abfda497796188  db-ip/dbip-asn-lite.mmdb
 cdc568c79cb7bb5f4a8812f212906f08  db-ip/dbip-city-lite.mmdb
 450fd461e9fb8c6e314d1c6a7e9242b0  db-ip/dbip-country-lite.mmdb
-4d4a595f873e86c24f14bf9bed34f536  geolite/GeoLite2-ASN.mmdb
+cdea7abad4f9ff660a9b81e513d88d75  geolite/GeoLite2-ASN.mmdb
 f361cefe0e4ba297b5e516de7ed77819  geolite/GeoLite2-City.mmdb
 bf3ce44c4c71b37f4098f9abd98635fe  geolite/GeoLite2-Country.mmdb
 d91a12de73d6673d8b5e3af5e43f590d  ip2region/ip.merge.txt
-7371b403ded90084f0b1a11ee364b43c  ip2region/ip2region_v4.xdb
+a661a77c0a91b5972bd7b54f1131640b  ip2region/ip2region_v4.xdb
 d9e4356146165d9dabba39e87869460b  ipdb/city.free.ipdb
